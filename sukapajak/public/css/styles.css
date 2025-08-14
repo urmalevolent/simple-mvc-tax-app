@@ -1,0 +1,124 @@
+:root {
+  --primary: #b6895b; /* Warna Kopi */
+  --bg: #010101; /* Warna Hitam */
+}
+.bg-gold {
+  background-color: #b6895b !important;
+  color: #fff; /* Warna teks putih agar kontras */
+}
+body {
+  font-family: Arial, sans-serif;
+}
+.hero {
+  color: black;
+  padding: 60px 0;
+  text-align: center;
+}
+.feature-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero-image {
+  max-width: 100%;
+  height: 300px;
+}
+.reason-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+.reason-item {
+  text-align: center;
+  padding: 20px;
+}
+.reason-item img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+}
+.reason-item p {
+  font-size: 14px;
+  color: #666;
+}
+.image-gallery {
+  position: relative;
+  height: 600px;
+}
+.c-img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.centered-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 76px); /* Kurangi tinggi navbar dari 100vh */
+  padding: 20px;
+}
+.form-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+.navbar-custom {
+  background-color: #005500;
+}
+
+.nav-link {
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #808080;
+  color: white;
+}
+
+/* Footer Start */
+footer {
+  text-align: center;
+  padding: 1rem 0 3rem;
+  margin-top: 3rem;
+}
+footer 
+
+footer .socials {
+  padding: 1rem 0;
+}
+
+footer .socials a {
+  color: #fff;
+  margin: 0 1rem;
+  font-size: 1.5rem; /* Ukuran ikon sosial media */
+}
+
+footer .socials a:hover,
+footer .links a:hover {
+  color: var(--bg);
+}
+
+footer .links {
+  margin-bottom: 1.4rem;
+}
+
+footer .links a {
+  color: #fff;
+  padding: 0.7rem 1rem;
+}
+
+footer .credit {
+  font-size: 0.8rem;
+}
+
+footer .credit a {
+  color: var(--bg);
+  font-weight: 700;
+}
+/* Footer End */
